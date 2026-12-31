@@ -18,6 +18,14 @@ It also includes a quick check of whether a layout survives losing any one zone.
 
 *For platform and reliability engineers.*
 
+## Data Platform Ops Skills
+
+**How can an AI agent help run your data platform safely?**
+
+[Data Platform Ops Skills](https://github.com/mkulakowski2/data-platform-ops-skills) is a set of six skills for AI coding agents: incident triage, postmortems, Iceberg decisions, Postgres migrations, Snowflake reviews and ClickHouse reviews. Every bundled query is read-only.
+
+*For data engineers who use AI agents such as Claude Code.*
+
 ## Also
 
 - [clickhouse-architecture-advisor](https://github.com/ClickHouse/agent-skills/pull/19), a skill I contributed to ClickHouse's official agent skills
